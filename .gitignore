@@ -1,11 +1,9 @@
-﻿__pycache__/
+﻿.venv/
+__pycache__/
 *.pyc
-.venv/
-.env
-instance/
-*.sqlite3
-*.log
-.vscode/
-*.egg-info/
 build/
 dist/
+*.spec
+.vs/
+.vscode/
+*.log
