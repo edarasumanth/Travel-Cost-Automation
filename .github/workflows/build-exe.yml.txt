@@ -30,8 +30,12 @@ jobs:
           venv\Scripts\activate
           pyinstaller MyPythonApp.spec --clean
 
-      - name: Upload EXE Artifact
+      - name: Zip EXE
+        run: |
+          Compress-Archive dist\MyPythonApp.exe MyPythonApp.zip
+
+      - name: Upload Artifact
         uses: actions/upload-artifact@v4
         with:
           name: MyPythonApp
-          path: dist/MyPythonApp
+          path: MyPythonApp.zip

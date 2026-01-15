@@ -1,16 +1,23 @@
-Employee Distance Calculator App
+# Travel Cost Automation
 
-Upload an Excel file with the following columns:
-- Employee Name
-- Source Address
-- Destination Address
-- Distance
+## Overview
+Travel Cost Automation is a desktop application that allows users to upload an Excel file, process travel distance and cost calculations, and download a processed Excel file.
 
-The app calculates distance (in km) and returns an updated Excel file.
+## How to Run
+1. Download the ZIP package
+2. Extract it
+3. Double-click `MyPythonApp.exe`
+4. Open your browser and go to:
+   http://127.0.0.1:5000
 
-Run:
-1. python -m venv venv
-2. venv\Scripts\activate  (Windows)
-3. pip install -r requirements.txt
-4. python app.py
-5. Open http://127.0.0.1:5000
+## Input
+- Excel file (.xlsx or .xls)
+
+## Output
+- Processed Excel file
+- Automatically saved in the user's **Downloads** folder
+
+## Notes
+- No Python installation required
+- Works fully offline
+- Tested on Windows 10 / 11
